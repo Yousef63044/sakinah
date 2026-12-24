@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>سكينة — مواقيت الصلاة والقبلة والقرآن والأذكار</title>
+  <meta name="description" content="سكينة: مواقيت الصلاة وعدّاد للصلاة القادمة، اتجاه القبلة من موقعك، المصحف كاملاً، أذكار الصباح والمساء وبعد الصلاة، مسبحة إلكترونية وعدّاد للصلاة على النبي. يعمل دون إنترنت.">
+  <meta name="theme-color" content="#0a1210" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f7f2e7" media="(prefers-color-scheme: light)">
+  <meta name="color-scheme" content="dark light">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="سكينة">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="preload" href="fonts/cairo-arabic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/amiri-quran-arabic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/app.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <a class="skip" href="#view">تجاوز إلى المحتوى</a>
+  <div class="app">
+    <header class="topbar" id="topbar"></header>
+    <main id="view" class="view" tabindex="-1" aria-live="polite">
+      <div class="boot" aria-hidden="true">
+        <div class="boot-mark"></div>
+        <div class="boot-line"></div>
+      </div>
+    </main>
+    <nav class="tabbar" id="tabbar" aria-label="التنقل الرئيسي"></nav>
+  </div>
+  <div id="sheet-root"></div>
+  <div id="toast-root" class="toast-root" role="status" aria-live="polite"></div>
+  <noscript>
+    <p style="padding:24px;text-align:center;font-family:sans-serif">
+      يحتاج هذا التطبيق إلى JavaScript لعرض المواقيت والقرآن.
+    </p>
+  </noscript>
+</body>
+</html>
